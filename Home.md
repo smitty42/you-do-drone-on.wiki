@@ -1,3 +1,3 @@
 Pinout:
 
-![](http://imgur.com/juDOCue)
+![](http://i.imgur.com/juDOCue.png)
